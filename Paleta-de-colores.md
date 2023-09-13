@@ -1,6 +1,6 @@
 La paleta de colores principal es la siguiente:
 
-* 1. * Negro == 
+* Negro == 
  > HEX #17202A  
  > RGB 23, 32, 42  
  > HSL 210, 29%, 13%
