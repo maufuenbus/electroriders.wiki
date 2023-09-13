@@ -7,12 +7,12 @@ La paleta de colores principal es la siguiente:
 
 * Verde == 
  > HEX #2ECC71  
- > RGB 46, 204, 113 
+ > RGB 46, 204, 113  
  > HSL 145, 63%, 49%
 
 * Amarillo == 
  > HEX #F7DC6F  
- > RGB 247, 220, 111
+ > RGB 247, 220, 111  
  > HSL 48, 89%, 70%
 
 https://htmlcolorcodes.com/es/
